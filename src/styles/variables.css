@@ -1,0 +1,31 @@
+:root {
+    --dark-font: #121212;
+    --light-font: #fff;
+    
+    --btn-color: #eb001b;
+    --hover-btn-color: #49ad43;
+    
+    --title-color-white: #fff;
+    --title-color-black: #000000;
+    
+    --text-color-white: #fff;
+    --text-color-black: #000000;
+
+    --title-size: 2.5rem;
+    --main-font-size: 1.25rem;
+
+    --bold-weight: 700;
+    --medium-weight: 500;
+    --regular-weight: 400;
+    --black-weight: 900;
+
+    --btn-width: 460px;
+    --btn-height: 100px;
+    --btn-font-size: 28px;
+    --btn-radius: 40px;
+
+    --default-vertical-padding: 60px 0;
+    --containers-gap: 30px;
+
+    --overlay-menu-bkg-color: #121212;
+}

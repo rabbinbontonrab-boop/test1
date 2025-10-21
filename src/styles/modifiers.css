@@ -1,0 +1,17 @@
+.text--bold {
+    font-weight: var(--bold-weight);
+}
+
+.backg-color_black {
+    background-color: var(--title-color-black);
+}
+
+.backg-color_white {
+    background-color: var(--title-color-white)
+}
+
+.section-title_two-lines {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}

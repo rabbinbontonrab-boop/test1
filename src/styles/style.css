@@ -1,0 +1,100 @@
+@import url('./modifiers.css');
+@import url('./header.css');
+@import url('./hero.css');
+@import url('./benefits.css');
+@import url('./rules.css');
+@import url('./forms.css');
+@import url('./slider.css');
+@import url('./footer.css');
+@import url('./overlay.css');
+@import url('./media.css');
+
+
+@font-face {
+    font-family: "Montserrat";
+    src: url('../assets/fonts/montserrat/Montserrat-Bold.ttf');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Montserrat";
+    src: url('../assets/fonts/montserrat/Montserrat-Regular.ttf');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Montserrat";
+    src: url('../assets/fonts/montserrat/Montserrat-Medium.ttf');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Montserrat";
+    src: url('../assets/fonts/montserrat/Montserrat-Black.ttf');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+.page {
+    font-family: "Montserrat";
+}
+
+.header,
+.hero,
+.benefits,
+.rules,
+.forms,
+.footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.header__container,
+.hero__container,
+.benefits__container,
+.rules__container,
+.forms__container,
+.footer__container {
+    max-width: 1280px;
+    box-sizing: border-box;
+}
+
+.page-buttons {
+    background-color: var(--btn-color);
+    text-transform: uppercase;
+    text-align: center;
+    vertical-align: center;
+    color: var(--text-color-white);
+    transition: 0.3s ease;
+    cursor: pointer;
+    font-weight: var(--bold-weight);
+}
+
+.page-buttons:hover {
+    background-color: var(--hover-btn-color);
+}
+
+.section-title {
+    font-size: var(--title-size);
+    text-transform: uppercase;
+    font-weight: var(--bold-weight);
+    text-align: center;
+}
+
+.page.active {
+    overflow: hidden;
+}

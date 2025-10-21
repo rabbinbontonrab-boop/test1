@@ -1,0 +1,51 @@
+.benefits__container {
+    width: 68.75%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    
+    gap: 30px;
+    padding: 60px 0;
+
+    color: var(--text-color-white);
+}
+
+.benefits__list {
+    width: 100%;
+
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+
+    gap: 30px;
+}
+
+.benefits__item {
+    max-width: 280px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    gap: 30px;
+
+    font-size: var(--main-font-size);
+}
+
+.benefit__icon {
+    height: 80px;
+}
+
+.benefit__title {
+    text-transform: uppercase;
+}
+
+.benefit__description {
+    max-width: 80%;
+    margin-top: -20px;
+}

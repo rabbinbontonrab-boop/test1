@@ -1,0 +1,90 @@
+@media (pointer: fine) or (hover: hover) {
+  .page-buttons:hover {
+    background-color: var(--hover-btn-color);
+  }
+}
+
+@media (max-width: 769px) {
+    :root {
+        --title-size: 1.25rem;
+        --btn-width: 230px;
+        --btn-height: 50px;
+        --btn-font-size: 14px;
+        --btn-radius: 20px;
+    }
+
+    .forms__btn {
+        width: var(--btn-width);
+        height: var(--btn-height);
+        border-radius: var(--btn-radius);
+        font-size: var(--btn-font-size);
+    }
+
+    .footer__title {
+        line-height: 30px;
+
+        font-size: calc(var(--main-font-size) - 5px);
+    }
+
+    .footer__icon {
+        width: 30px;
+        height: 30px;
+    }
+
+    .rules__item-number {
+        font-size: calc(var(--title-size) * 2);
+    }
+
+    .header__menu-btn {
+        width: 45px;
+        height: 30px;
+    }
+
+    .overlay__menu-btn {
+        width: var(--btn-width);
+        height: var(--btn-height);
+        border-radius: var(--btn-radius);
+        font-size: var(--btn-font-size);
+    }
+}
+
+@media (max-width: 690px) {
+    .header__logo {
+        width: 40px;
+        height: 40px;
+    }
+
+    .header__container {
+        height: 60px;
+        padding: 0 25px;
+    }
+
+    .header__title {
+        font-size: calc(var(--main-font-size) / 1.5);
+    }
+
+    .header__menu-btn {
+        width: 30px;
+        height: 18px;
+    }
+
+    .header__menu-btn-line-one,
+    .header__menu-btn-line-two,
+    .header__menu-btn-line-three {
+        height: 2px;
+    }
+
+    .overlay__menu {
+        width: 320px;
+    }
+}
+
+@media (max-width: 450px) {
+    .header__title {
+        font-size: calc(var(--main-font-size) / 2);
+    }
+
+    .footer__container {
+        gap: 15px;
+    }
+}

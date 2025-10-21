@@ -1,0 +1,34 @@
+.hero__container {
+    width: 40%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+    padding: 60px 0;
+    gap: 30px;
+
+    color: var(--text-color-black);
+    text-align: center;
+}
+
+.hero__title-name {
+    font-size: calc(var(--main-font-size) + 10px);
+}
+
+.hero__subtitle {
+    font-size: calc(var(--main-font-size) - 8px);
+    line-height: 20px;
+}
+
+.hero__text {
+    font-size: var(--title-size);
+}
+
+.hero__btn {
+    width: var(--btn-width);
+    height: var(--btn-height);
+    border-radius: var(--btn-radius);
+    font-size: var(--btn-font-size);
+}
